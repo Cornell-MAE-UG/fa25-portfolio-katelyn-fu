@@ -11,16 +11,16 @@ image: /assets/images/3270-final-project-photo.png
 
 Hand calculation results:
 
-    Maximum normal stress: 32.56 ksi (calculated using simple Euler-Bernoulli beam bending theory σ max = Mc/I)
+Maximum normal stress: 32.56 ksi (calculated using simple Euler-Bernoulli beam bending theory σ max = Mc/I)
 
-    Load Point Deflection: 0.421 in (calculated using cantilever tip-deflection formula δ = PL^3/3EI)
+ Load Point Deflection: 0.421 in (calculated using cantilever tip-deflection formula δ = PL^3/3EI)
 
 
 FEM Calculation Results (ANSYS):
 
-    Maximum normal stress: 96.93 ksi (local peak stress occurring at the sharp fillet where the drive meets the handle)
+Maximum normal stress: 96.93 ksi (local peak stress occurring at the sharp fillet where the drive meets the handle)
 
-    Load Point Deflection: 0.5701 in (measured where the 37.5 lbf load is applied)
+Load Point Deflection: 0.5701 in (measured where the 37.5 lbf load is applied)
 
 <img src="/fa25-portfolio-katelyn-fu/assets/images/ansys-total-deformation.png"
      alt="Ansys total deformation"

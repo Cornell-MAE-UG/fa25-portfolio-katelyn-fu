@@ -41,3 +41,99 @@ Load Point Deflection: 0.5701 in (measured where the 37.5 lbf load is applied)
 
 
 ### My Design:
+
+5.2.1 Results:
+
+1. Key dimensions: L = 20 in (distance from drive center to load application point)
+Total physical handle length = 21 in (provides grip extension beyond load point)
+h = 0.425 in
+b = 0.45 in
+Drive dimensions: 3/8 in square drive, 0.5 in height above handle
+Drive-to-Handle Fillet Radius: 0.06 in (to eliminate the 90 degree inside-corner stress concentration)
+
+CAD images:
+<img src="/fa25-portfolio-katelyn-fu/assets/images/full-view.png"
+     alt="full view"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/top-view.png"
+     alt="top view"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/angled-view.png"
+     alt="angled view"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/filet-radius.png"
+     alt="filet radius"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/filet-radius2.png"
+     alt="filet radius 2"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+2. The final design uses Ti-6Al-4V (Aged), selected over M42 tool steel, aluminum alloys (2024-T3, 7075-T6), and annealed alloy steels (AISI 4140, 6150).
+
+Properties:
+
+E = 16.8e6 psi
+
+v = 0.36
+
+Yield strength = 152 ksi
+
+Fracture Toughness = 80 ksi in^0.5
+
+Fatigue Strength (10^7 cycles, R = -1) = 90 ksi
+
+Density = 0.16 lb/in^3
+
+Raw Material Price = $3200/ft^3
+
+Machinability = 39 sfm
+
+Weldability: Good
+
+Durability: Excellent (fresh and salt water)
+
+Sustainability = 100% recyclable
+
+3. Loads and Boundary Conditions:
+
+Fixed support applied to the upper 0.4 in of the 3/8 square drive
+
+Lateral force of P = M/L = 600 in lbf/20 in = 30 lbf applied across the handle thickness at L = 20 in
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/ansys-force.png"
+     alt="Ansys force"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/ansys-fixed-support.png"
+     alt="Ansys fixed support"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+4. ANSYS Normal Stress Plot
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/ansys-normal-stress-my-design.png"
+     alt="Ansys normal stress"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+5. Maximum Normal Stress: 60200 psi localized at the drive to handle fillet transition.
+
+Load Point Deflection: 2.006 in measured at the free end of the handle under the 30 lbf load at L = 20 in
+
+<img src="/fa25-portfolio-katelyn-fu/assets/images/ansys-total-deformation-my-design.png"
+     alt="Ansys total deformation"
+     style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+
+6. Total component weight: 0.64 lb
+
+Raw Material Cost: $7.40 USD
+
+Recyclability: 100% recyclable (Ti-6Al-4V is fully reclaimable and recycable as scrap metal)
+
+Machinability: 39 sfm
+
+Corrosion Resistance: Excellent in both fresh water and walt water environments due to a stable protective titanium oxide passivation layer
+
+5.2.2 Reflection:

@@ -36,7 +36,9 @@ Load Point Deflection: 0.5701 in (measured where the 37.5 lbf load is applied)
 
 
 **5.1.2 Questions:**
+
 **1.** The hand calculation yields a nominal maximum normal stress of 35.56 ksi whereas the FEM analysis shows a higher peak normal stress of 96.93 ksi. They differ significantly because simple beam theory assumes a smooth, uniform cross-section all the way to a rigid support and ignores local geometry. In contrast, the 3D FEM model captures the severe geometric discontinuity (stress concentration factor) at the 90 degree sharp corner where the 3/8 in square drive transitions into the flat surface of the handle which causes a localized stress spike.
+
 **2.** The hand calculation predicts a tip deflection of 0.421 in, while the FEM analysis predicts a slightly higher deflection of 0.5701 in. This difference occurs because hand calculations assume an infinitely rigid built-in support exactly at the drive centerline. The 3D FEM model incorporates the actual boundary conditions (clamping only the upper 0.4 in of the drive) and allows for compliance and slight rotation in the lower portion of the drive block and transverse shear deformation that Euler-Bernoulli beam theory neglects.
 
 

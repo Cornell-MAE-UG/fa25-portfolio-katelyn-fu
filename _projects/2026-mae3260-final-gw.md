@@ -20,13 +20,13 @@ Katelyn- State-space model with disturbance and sensor noise inputs (pg 5-7)
 
 Tim- Modeling actuators and sensors for the aircraft, Livescript simulation (pg 8-9)
 
-### My Contribution
+### My Contribution:
 
 My contribution focused on developing a reduced-order state-space model of the aircraft's longitudinal pitch dynamics. Using the nonlinear equations of motion and aerodynamic parameters of the North American Navion, I derived the linearized state equations governing angle of attack, pitch rate, and pitch angle.
 
 I incorporated vertical wind gusts into the state equations and sensor measurement noise into the output equations. I also analyzed the eigenvalues of the system to evaluate open-loop stability and demonstrate the need for active feedback control.
 
-### MAE 3260 Concepts Applied
+### MAE 3260 Concepts Applied:
 
 - Ordinary differential equations
 
